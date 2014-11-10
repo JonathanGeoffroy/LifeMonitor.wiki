@@ -4,7 +4,7 @@ This abstract class is used to automatically make HTTP requests.
 
 The Helper is constructed with two parameters : 
 * the Context : the Activity making the request,
-* a RESTListener : the class which reacts asynchronously and gives the result to the Context. This class is defined anonymously and must override the methods declared in the corresponding interface, which means at least a method when everything is okay and a method when an error occurs.
+* a RESTListener : the class which reacts asynchronously and gives the result to the Context. This class is defined anonymously and must override the methods declared in the corresponding interface, which means at least one method when everything is okay and one method when an error occurs.
 
 When making a request, you need to provide two parameters : 
 * the uri (the server url is already known),
