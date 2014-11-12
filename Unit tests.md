@@ -1,1 +1,1 @@
-Each test class must extend AbstractTestCase, which gives the REST URL for tests.
+Each test class must extend **AbstractTestCase**, which gives the REST URL for tests.
