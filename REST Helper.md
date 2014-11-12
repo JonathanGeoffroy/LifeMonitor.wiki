@@ -1,5 +1,3 @@
-# REST Helper
-
 This abstract class is used to automatically make HTTP requests. 
 
 The Helper is constructed with two parameters : 
@@ -25,3 +23,5 @@ Here is an example of GET request for a list of treatments :
            // code executed when there is an error during the HTTP request or parsing
         }
     }
+
+It's the same for a SingleResultRESTHelper, with the SingleResultRESTListener.
