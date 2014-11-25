@@ -1,6 +1,6 @@
-This abstract class is used to automatically make HTTP requests. 
+The RESTHelper abstract class is used to automatically make HTTP requests. 
 
-The RESTHelper is constructed with the parameter context Context : the Activity making the request.
+The RESTHelper is constructed with a parameter Context : the Activity making the request.
 
 When making a request, you need to provide two parameters : 
 * the uri (the server url is already known),
