@@ -12,7 +12,8 @@ You need to know if your request will return a single result or a list of result
 Here is an example of GET request for a list of treatments : 
 
     RESTHelper<Treatment> restHelper = new RESTHelper<Treatment>(this);
-    restHelper.sendGETRequestForSingleResult("/treatment", Treatment.class, new MultipleResultsRESTListener<Treatment>() {
+    restHelper.sendGETRequestForSingleResult("/treatment", Treatment.class,
+new MultipleResultsRESTListener<Treatment>() {
         @Override
         public void onGetResponse(List<Treatment> results) {
             // code executed when the request succeeds
