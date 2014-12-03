@@ -1,0 +1,1 @@
+Les structures des tables de la base de données seront définies ici :+1: 
