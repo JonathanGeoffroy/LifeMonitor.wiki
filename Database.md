@@ -10,5 +10,17 @@ La table contenant les médicaments est composée des champs :
 
 ##Enumérations 
 ###shape 
-     
+     Ce champ contient la forme du médicament dont les valeurs possibles sont : 
+       * Gel        : Gel 
+       * Capsule    : Gélule 
+       * Pills      : Comprimé
+       * Ointment   : Pommade
+       * Powder     : Poudre
+       * Gas        : Gaz 
+       * Plant      : Plante
+       * Solution   : Solution
+       * Pellet     : Capsule
+       * Creme      : Crème
+       * Liquid     : Sirop
+       * Suspension : Suspension
  
