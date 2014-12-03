@@ -24,3 +24,15 @@ Ce champ contient la forme du médicament dont les valeurs possibles sont :
   * Liquid     : Sirop
   * Suspension : Suspension
  
+###howToTake
+  * Oral                 : Orale
+  * Dermal               : Cutanée
+  * Intravenous          : Intraveineuse
+  * Auricular            : Auriculaire
+  * Intramuscular        : Intramusculaire
+  * Inhaled              : Inhalée
+  * Sublingual           : Sublinguale
+  * Opthalmic            : Opthalmique
+  * Perineural           : Périneurale
+  * Nasal                : Nasale
+  * Endotracheopulmonary : Endotrachéobronchique
