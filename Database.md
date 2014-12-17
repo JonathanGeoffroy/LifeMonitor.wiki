@@ -20,7 +20,7 @@ Ce champ contient la forme du médicament dont les valeurs possibles sont :
   * Plant      : Plante
   * Solution   : Solution
   * Pellet     : Capsule
-  * Creme      : Crème
+  * Cream      : Crème
   * Liquid     : Sirop
   * Suspension : Suspension
  
