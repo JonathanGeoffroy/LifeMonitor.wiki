@@ -32,7 +32,7 @@ Ce champ contient la forme du médicament dont les valeurs possibles sont :
   * Intramuscular        : Intramusculaire
   * Inhaled              : Inhalée
   * Sublingual           : Sublinguale
-  * Opthalmic            : Opthalmique
+  * Ophtalmic            : Opthalmique
   * Perineural           : Périneurale
   * Nasal                : Nasale
   * Endotracheopulmonary : Endotrachéobronchique
