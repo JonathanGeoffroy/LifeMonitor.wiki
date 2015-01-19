@@ -1,3 +1,6 @@
+# Activity
+To add a button, you need in a first time to create the activity that you want to call with it. (for example : AddTreatmentActivity.java)
+
 # Pictures
 In order to create a new button, you need to add 3 pictures in the res/drawable-hdpi folder.
 Each picture need to be approximately 90x120 pixels.
