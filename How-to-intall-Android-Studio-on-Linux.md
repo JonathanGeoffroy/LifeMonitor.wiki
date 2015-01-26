@@ -11,7 +11,7 @@
 ### For any Problems : 
 Android Studio can gave a solution : Read the Android Studio status
 
-If Android Studio status shows nothing : 
+If Android Studio status shows nothing :
 1. Remove _.android_ _.AndroidStudio Folders_
 2. Got to _File->Restart_ and invalidate cache
 3. Retry
