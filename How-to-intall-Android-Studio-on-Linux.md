@@ -28,6 +28,15 @@ Open up the "build.gradle" file and alter this line (select your version):
 
 `classpath 'com.android.tools.build:gradle:0.7.+'`
 
+### Device unrecognized in Android Studio:
+1. Type in terminal "adb server-start"
+2. Check Your device is in developper mode
+3. Plug in your device
+4. Check debug usb is activated In developper option
+5. Click on notification " Connected as device ..."  when your device is pluged
+6. Turn on "Connected as Camera"
+7. If problem persists, try to close Android Studio, type "adb kill all && adb server-start" then restart Android Studio
+
 
 ### Other Known Issues : 
 [Use the official Website](http://tools.android.com/knownissues)
