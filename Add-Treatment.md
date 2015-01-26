@@ -9,7 +9,8 @@ Before adding the treatment, the Activity first checks the data:
 
 * _start date_ should not be expired, i.e. it must be today or later. Note that this factor doesn't depend on the time, but only the date, which means that _start date_ must be after today at 00:00.
 * _start date_ must be before  _end date_.
-* _dosage_ is a positive number.
+* _frequency_ is a strictly positive number.
+* _quantity_ is a strictly positive number.
 
 If at least one of there constraints aren't respected, a Toast displays the error. Otherwise, the POST Request is sent.
 
