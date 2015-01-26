@@ -27,7 +27,7 @@ Open up the "build.gradle" file and alter this line (select your version):
 
 `classpath 'com.android.tools.build:gradle:0.7.+'`
 
-### Device unrecognized in Android Studio:
+### Device unrecognized (appears as" ??????"/doesn't appear) in Android Studio:
 1. Type in terminal "adb server-start"
 2. Check your device is in developer mode
 3. Plug in your device
