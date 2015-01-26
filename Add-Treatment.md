@@ -12,7 +12,7 @@ Before adding the treatment, the Activity first checks the data:
 * _frequency_ is a strictly positive number.
 * _quantity_ is a strictly positive number.
 
-If at least one of there constraints aren't respected, a Toast displays the error. Otherwise, the POST Request is sent.
+If at least one of these constraints aren't respected, a Toast displays the error. Otherwise, the POST Request is sent.
 
 ## Add Treatment into Database ##
 
