@@ -1,7 +1,7 @@
 ## Installation :
 
 1. Download Android Studio and Linux SDK [Here](http://developer.android.com/sdk/index.html)
-2. Unzip Android Studio and launch it (./install_folder/bin/studio.sh)
+2. Unzip Android Studio and launch it (_./install_folder/bin/studio.sh_)
 3. Go to "Options/Structures", select the SDK folder and choose your jdk
 4. Import the project (select a non android-studio project)
 5. Done
@@ -13,13 +13,13 @@ Android Studio can gave a solution : Read the Android Studio status
 
 If nothing : 
 
-1. Remove .android .AndroidStudio Folders
-2. Got to File->Restart and invalidate cache
+1. Remove _.android_ _.AndroidStudio Folders_
+2. Got to _File->Restart_ and invalidate cache
 3. Retry
 
 ### Could not find java version : 
 1. Install Java jdk (Oracle)
-2. Go to File->Other Settings->Default Project Structure->SDKs
+2. Go to _File->Other Settings->Default Project Structure->SDKs_
 3. Choose your jdk path
 
 ### Error: You are using an old, unsupported version of Gradle : 
