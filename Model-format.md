@@ -2,7 +2,8 @@ In order to use REST helpers, each class in the model must respect the following
 
 * each json field is an attribute with exactly the same name,
 * each attribute has getter and setter,
-* empty constructor (no parameters).
+* empty constructor (no parameters),
+* no method starting with "get" or "set" except for getters and setters.
 
 Example : 
 
