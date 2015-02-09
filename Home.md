@@ -1,7 +1,7 @@
 Welcome to the LifeMonitor wiki!
 
 # Documentation #
-
+[Our homepage: access everything from there !](http://noun59.github.io/LifeMonitor_Doctor/)
 ## User Wiki ##
 
 Coming soon
