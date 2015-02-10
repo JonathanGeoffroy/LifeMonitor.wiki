@@ -1,7 +1,14 @@
 Here users can find how to use each feature of the application.
 
+# Medical Record
+
+Initially, the application opens directly in the Medical Record. The patient can see his allergies in red, his illnesses in yellow and his treatments in green.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/medicalRecord.png" height="550" />
 
 # Menu
+
+The access the other features, the user has to click on the menu icon in the top left-hand corner to open the menu.
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/menu.png" height="550" />
 
