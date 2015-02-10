@@ -19,3 +19,15 @@ The access the other features, the user has to click on the menu icon in the top
 Here are listed all the treatments that must be taken today. For each treatment, the designation of the medicine is given as well as the time when the dose must be taken. When the patient takes the dose, he must confirm it by switching from "off" to "on".
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/todayMedicine.png" height="550" />
+
+# Add an Appointment
+
+The user can add appointments with one of his doctors directly in the application. He must just provide his doctor's name and valid date and hours.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addAppointment.png" height="550" />
+
+# Add a treatment
+
+If user wants to add a personal treatment with no prescription, he must provide an existing medicine, which can be found by autocompletion. Then he must give the quantity of medicine per dose and the frequency of the treatment. Next the user must give valid start and end dates of treatment. Finally, he can choose if he wants to be notified when he must take the treatment (checked by default).
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatmentAutocomplete.png" height="550" />   <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatment.png" height="550" />
