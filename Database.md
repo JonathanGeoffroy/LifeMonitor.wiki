@@ -1,16 +1,21 @@
-Les structures des tables de la base de données seront définies ici.
+# Database
 
-#Medicine
-La table contenant les médicaments est composée des champs : 
- * id          : identifiant du médicament (Integer)
- * name        : Nom du médicament (String) 
- * shape       : La forme du médicament (String[Enum])
- * howToTake   : La voie d'administration (String[Enum])
- * dangerLevel : Niveau de dangerosité (Integer entre 1 et 3)
+Structures of the different tables in database are described here.
 
-##Enumérations 
-###shape 
-Ce champ contient la forme du médicament dont les valeurs possibles sont : 
+# Medicine tables
+
+## Medicine
+ * id          : Integer
+ * name        : String
+ * shape       : String[Enum]
+ * howToTake   : String[Enum]
+ * dangerLevel : Integer (between 1 and 3)
+
+## Enums
+
+Here is the French translation for each value in Shape and HowToTake tables.
+
+### Shape
   * Gel        : Gel 
   * Capsule    : Gélule 
   * Pills      : Comprimé
@@ -24,7 +29,7 @@ Ce champ contient la forme du médicament dont les valeurs possibles sont :
   * Liquid     : Sirop
   * Suspension : Suspension
  
-###howToTake
+### HowToTake
   * Oral                 : Orale
   * Dermal               : Cutanée
   * Intravenous          : Intraveineuse
