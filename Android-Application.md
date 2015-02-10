@@ -31,3 +31,10 @@ The user can add appointments with one of his doctors directly in the applicatio
 If user wants to add a personal treatment with no prescription, he must provide an existing medicine, which can be found by autocompletion. Then he must give the quantity of medicine per dose and the frequency of the treatment. Next the user must give valid start and end dates of treatment. Finally, he can choose if he wants to be notified when he must take the treatment (checked by default).
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatmentAutocomplete.png" height="550" />   <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatment.png" height="550" />
+
+# Add a genetic disease
+
+User can give information about his genetic diseases. He must choose from an exiting list of diseases.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatmentAutocomplete.png" height="550" />
+
