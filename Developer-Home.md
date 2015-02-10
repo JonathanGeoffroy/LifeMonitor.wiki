@@ -24,7 +24,7 @@ Here developers can find all links to wiki pages and tools.
 
 ## Tests
 
-* [Unit Tests](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Unit-tests)
+Each test class must extend **AbstractTestCase**, which gives the REST URL for tests.
 
 # Tools
 
