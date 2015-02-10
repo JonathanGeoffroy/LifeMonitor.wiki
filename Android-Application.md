@@ -36,5 +36,8 @@ If user wants to add a personal treatment with no prescription, he must provide 
 
 User can give information about his genetic diseases. He must choose from an exiting list of diseases.
 
-<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatmentAutocomplete.png" height="550" />
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addGeneticDisease.png" height="550" />
 
+# Pharmacies nearby
+
+As it can be useful to locate all pharmacies nearby.
