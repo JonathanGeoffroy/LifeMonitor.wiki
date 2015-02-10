@@ -32,6 +32,11 @@ If user wants to add a personal treatment with no prescription, he must provide 
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatmentAutocomplete.png" height="550" />   <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addTreatment.png" height="550" />
 
+# Notifications
+
+Once a treatment is added, a first notification will happen 10 seconds later as an example. Then, the next notifications will appear when the dose must actually be taken.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/treatmentNotification.png" height="550" />
 # Add a genetic disease
 
 User can give information about his genetic diseases. He must choose from an exiting list of diseases.
@@ -40,4 +45,12 @@ User can give information about his genetic diseases. He must choose from an exi
 
 # Pharmacies nearby
 
-As it can be useful to locate all pharmacies nearby.
+As it can be useful to locate pharmacies nearby, LifeMonitor uses geolocation to find the user's position and show all pharmacies within a radius of 1 km. If the user chooses one of them, he can get its name.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/pharmaciesNearby.png" height="550" />   <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/pharmacyName.png" height="550" />   <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/pharmaciesNearbyToast.png" height="550" />
+
+# Settings
+
+The user can customize his personal information. He must provide an emergency number if he wants to be able to call directly from the menu.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/settings.png" height="550" />
