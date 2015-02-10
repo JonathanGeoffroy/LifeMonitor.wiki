@@ -15,7 +15,6 @@ Here developers can find all links to wiki pages and tools.
 
 ## Activities
 
-* [Add button in the dashboard](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Add-button-in-the-dashboard)
 * [Add Treatment](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Add-Treatment)
 
 ## Helpers
@@ -31,14 +30,3 @@ Each test class must extend **AbstractTestCase**, which gives the REST URL for t
 * [Trello](https://trello.com/b/xDvXJpNM/lifemonitor)
 * [Slack](https://lifemonitor.slack.com/)
 * [Project Links](http://noun59.github.io/LifeMonitor_Doctor/)
-
-# LifeLab Team
-
-* Célia Cacciatore
-* Dorian Burihabwa
-* Edmond Vanovertveldt
-* Grégory Lefer
-* Jonathan Geoffroy
-* Maxime Douylliez
-* Quentin Bailleul
-* Romain Philippon
