@@ -37,7 +37,7 @@ Here is the French translation for each value in Shape and HowToTake tables.
   * Intramuscular        : Intramusculaire
   * Inhaled              : Inhalée
   * Sublingual           : Sublinguale
-  * Ophtalmic            : Opthalmique
+  * Ophtalmic            : Ophtalmique
   * Perineural           : Périneurale
   * Nasal                : Nasale
   * Endotracheopulmonary : Endotrachéobronchique
