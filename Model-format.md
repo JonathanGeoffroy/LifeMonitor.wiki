@@ -1,3 +1,5 @@
+# Model classes
+
 In order to use REST helpers, each class in the model must respect the following format: 
 
 * each json field is an attribute with exactly the same name,
@@ -5,7 +7,7 @@ In order to use REST helpers, each class in the model must respect the following
 * empty constructor (no parameters),
 * no method starting with "get" or "set" except for getters and setters.
 
-Example : 
+## Example : 
 
     public class Medicine {
         private int id;
@@ -21,6 +23,8 @@ Example :
         }
     }
 
+# Enum classes
+
 If it's an Enum class, it must respect the following format:
 
 * constants must have exactly the same name as json fiels, but with capital letters,
@@ -33,7 +37,7 @@ Then the deserializer must respect the following format:
 * class must override `deserialize()` method,
 * in this method, use `jp.readValueAs` to get the json field, and `valueOf` to instanciate your enum class.
 
-Example:
+## Example:
 
 Model class:
 
