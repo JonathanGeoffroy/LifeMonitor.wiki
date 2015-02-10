@@ -5,7 +5,7 @@ Your doctor is always with you !
 
 # Users Documentation
 
-TODO
+[User Home](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/User-Home)
 
 # Developers Documentation
 
