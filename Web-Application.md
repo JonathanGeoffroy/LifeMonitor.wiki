@@ -32,3 +32,13 @@ The doctor can add a prescription directly in the application. He must provide t
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/treatmentAutocomplete.png" height="400" />
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/addPrescription.png" height="400" />
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/addPrescriptionDoctor.png" height="400" />
+
+# Add an Appointment
+
+The doctor has a direct access to his calendar, which displays all his appointments with patients.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/calendar.png" height="400" />
+
+By clicking on a day, he can choose an hour to add a new appointment with the patient.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/addAppointment.png" height="400" />
