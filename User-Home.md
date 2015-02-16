@@ -9,4 +9,4 @@ The Android application is for patients whereas the Web application is for docto
 
 # Web application
 
-TODO
+[Use Web application](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Web-Application)
