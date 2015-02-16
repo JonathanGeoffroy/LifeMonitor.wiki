@@ -18,3 +18,11 @@ The doctor directly accesses the patient's Medical Record. He see the patient's 
 If a patient takes a personal treatment with no prescription, the doctor can still see information thanks to the associated filter.
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/selfMedication.png" height="400" />
+
+# Add a Prescription
+
+The doctor can add a prescription directly in the application. He must provide the name of the medicine, which can be found by autocompletion. Then he must precise the starting date of the treatment, the frequency, the quantity and the duration. Finally, he must confirm the prescription.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/treatmentAutocomplete.png" height="400" />
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/addPrescription.png" height="400" />
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/addPrescriptionDoctor.png" height="400" />
