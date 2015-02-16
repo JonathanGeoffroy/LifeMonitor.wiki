@@ -7,7 +7,9 @@ Initially, the application opens directly in the Medical Record. The patient can
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/medicalRecord.png" height="550" />
 
 This feature is also in the menu.
+When clicking on a treatment, the user can get information, such as the beginning date, and information about the medicine he must take.
 
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/treatmentInformation.png" height="550" />   <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/medicineInformation.png" height="550" />
 # Menu
 
 The access the other features, the user has to click on the menu icon in the top left-hand corner to open the menu.
