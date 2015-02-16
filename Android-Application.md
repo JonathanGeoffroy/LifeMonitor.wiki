@@ -37,11 +37,6 @@ If user wants to add a personal treatment with no prescription, he must provide 
 Once a treatment is added, a first notification will happen 10 seconds later as an example. Then, the next notifications will appear when the dose must actually be taken.
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/treatmentNotification.png" height="550" />
-# Add a genetic disease
-
-User can give information about his genetic diseases. He must choose from an exiting list of diseases.
-
-<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/android/addGeneticDisease.png" height="550" />
 
 # Pharmacies nearby
 
