@@ -13,6 +13,12 @@ The doctor directly accesses the patient's Medical Record. He see the patient's 
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/medicalRecord.png" height="400" />
 
+# Treatment in Progress
+
+The doctor can check if the patient really follows the prescription. For each treatment, all taken doses are in green whereas missed doses are in red.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/takenMedication.png" height="400" />
+
 # Self Medication
 
 If a patient takes a personal treatment with no prescription, the doctor can still see information thanks to the associated filter.
