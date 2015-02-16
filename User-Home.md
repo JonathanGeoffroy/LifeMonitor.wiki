@@ -3,10 +3,10 @@
 Here, users can find all information on how to use LifeMonitor application.
 The Android application is for patients whereas the Web application is for doctors.
 
-# Android Application
+# Android Application tutorial for patients
 
-[Use Android application](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Android-Application)
+[Android application](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Android-Application)
 
-# Web application
+# Web application tutorial for doctors
 
-[Use Web application](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Web-Application)
+[Web application](https://github.com/JonathanGeoffroy/LifeMonitor/wiki/Web-Application)
