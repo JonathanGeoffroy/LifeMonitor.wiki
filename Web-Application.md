@@ -12,3 +12,9 @@ The doctor can see the list of all his patients, and search for one of them easi
 The doctor directly accesses the patient's Medical Record. He see the patient's allergies in red, illnesses in yellow and prescriptions and treatments in green.
 
 <img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/medicalRecord.png" height="400" />
+
+# Self Medication
+
+If a patient takes a personal treatment with no prescription, the doctor can still see information thanks to the associated filter.
+
+<img src="https://github.com/JonathanGeoffroy/LifeMonitor/blob/master/doc/web/selfMedication.png" height="400" />
